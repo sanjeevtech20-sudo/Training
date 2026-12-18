@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Phase 2 Training: Dec 18–30</title>
+<meta name="claude:search" content="A 13-day bodyweight and backpack training schedule for December 18 to 30, 2026. Pick a day to see its exercises, tick off sets as you finish them and note the backpack load. Works like a workout tracker or habit checklist.">
+<link rel="manifest" href="manifest.json"><meta name="theme-color" content="#1f6f5c"><link rel="icon" href="icon-192.png"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f3f1ec;--card:#fff;--ink:#1c2320;--mute:#667068;--line:#d9d6cc;--acc:#1f6f5c;--accbg:#dcefe8;--rest:#e8e5dc;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#151a18;--card:#1e2522;--ink:#ecf0ed;--mute:#9aa59e;--line:#313a36;--acc:#5fcfb0;--accbg:#1f3a32;--rest:#232b27}}
+:root[data-theme="dark"]{--bg:#151a18;--card:#1e2522;--ink:#ecf0ed;--mute:#9aa59e;--line:#313a36;--acc:#5fcfb0;--accbg:#1f3a32;--rest:#232b27}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,sans-serif}
+main{max-width:560px;margin:0 auto;padding:18px 16px 40px}
+h1{font:700 30px/1.1 system-ui,sans-serif;font-stretch:condensed;margin:0 0 4px}
+.sub{color:var(--mute);margin:0 0 14px}
+.gate{background:var(--card);border-left:4px solid var(--acc);padding:10px 12px;border-radius:6px;font-size:14px;margin-bottom:14px}
+.strip{display:flex;gap:6px;overflow-x:auto;padding-bottom:8px;margin-bottom:10px}
+.d{flex:0 0 auto;min-width:54px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:6px 4px;text-align:center;font:inherit;cursor:pointer}
+.d b{display:block;font:700 20px/1.1 system-ui,sans-serif}.d span{font-size:12px;color:var(--mute)}
+.d.rest{background:var(--rest)}.d.sel{outline:2px solid var(--acc);outline-offset:1px}.d.done{background:var(--accbg)}
+.d:focus-visible,input:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}
+h2{font:700 24px/1.15 system-ui,sans-serif;margin:0}
+.tag{color:var(--mute);font-size:14px;margin:2px 0 10px}
+ul{list-style:none;margin:0;padding:0}
+li{border-top:1px solid var(--line)}
+label{display:flex;gap:10px;align-items:flex-start;padding:10px 0;cursor:pointer}
+input[type=checkbox]{width:22px;height:22px;margin:1px 0 0;accent-color:var(--acc);flex:0 0 auto}
+.n{font-weight:600}.r{color:var(--mute);font-size:14px}
+li.ok .n{text-decoration:line-through;color:var(--mute)}
+.note{margin-top:10px;font-size:14px;color:var(--mute)}
+.log{display:flex;gap:8px;align-items:center;margin-top:12px;font-size:14px}
+.log input{flex:1;min-width:0;padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit}
+.prog{margin:12px 0 0;font-size:14px;color:var(--mute)}
+.bar{height:6px;background:var(--rest);border-radius:3px;margin-top:4px;overflow:hidden}.bar i{display:block;height:100%;background:var(--acc);width:0}
+.tips{margin-top:16px;font-size:14px;color:var(--mute)}
+</style></head><body><main>
+<h1>Phase 2 training</h1>
+<p class="sub">Dec 18–30, 2026 · bodyweight and backpack</p>
+<div class="gate">Train only if shoulder, back and legs feel normal in daily movement and the warm-up. Keep 1–3 reps in reserve, rest 2–3 min, and stop for sharp or worsening pain.</div>
+<div class="strip" id="strip"></div>
+<div class="card" id="card"></div>
+<div class="tips">Progress only when the session and the next 24 hours felt fine. Change one thing at a time: reps or load.</div>
+</main>
+<script>
+var A1=[["Squat, 3 s down, 1 s pause","3×15"],["Split squat","2×8 per leg"],["Single-leg glute bridge","3×8 per leg"],["Calf raise, 3 s down","3×15"],["Wall sit","2×30 s"],["Dead bug","3×10 per side"]];
+var A2=[["Backpack squat, 3 s down","4×15"],["Bulgarian split squat","3×8 per leg"],["Single-leg glute bridge","3×10 per leg"],["Single-leg calf raise","3×10 per leg"],["Wall sit","3×30 s"],["Hollow hold (bent knees)","3×20 s"]];
+var A3=[["Backpack squat, 3 s down, 2 s pause","4×15–18"],["Bulgarian split squat","3×10 per leg"],["Single-leg glute bridge","3×12 per leg"],["Single-leg calf raise","3×12 per leg"],["Wall sit","3×40 s"],["Hollow hold","3×25 s"]];
+var B1=[["Push-up, 3 s down","3×15"],["Backpack row, 2 s squeeze","4×12"],["Prone Y-T-W raise","2×6 each"],["Backpack curl","3×10"],["Side plank","2×25 s per side"]];
+var B2=[["Push-up, 3 s down, 1 s pause","4×15–18"],["Pike push-up (only if Dec 21 caused no pain)","2×6"],["Backpack row, 2 s squeeze","4×12–15"],["Prone Y-T-W raise","3×6 each"],["Backpack curl","3×12"],["Side plank","3×30 s per side"]];
+var T=[["Wrist curl","2×15, easy"],["Reverse wrist curl","2×15, easy"]];
+var W=[["Easy walk + mobility","20–30 min"]];
+var D=[
+[18,"Fri","Strength A","Lower body + core",A1],
+[19,"Sat","Light tendon","Upper only, easy effort",T],
+[20,"Sun","Rest","Complete rest or an easy walk",[]],
+[21,"Mon","Strength B","Push + pull. Only if shoulder and back are comfortable",B1],
+[22,"Tue","Recovery","Walk and mobility",W],
+[23,"Wed","Strength A","Lower body + core",A2],
+[24,"Thu","Light tendon","Upper only, easy effort",T],
+[25,"Fri","Rest","Complete rest",[]],
+[26,"Sat","Strength B","Push + pull. If symptoms returned after Dec 21, cut volume",B2],
+[27,"Sun","Recovery","Easy walk and mobility",W],
+[28,"Mon","Strength A","Lower body + core",A3],
+[29,"Tue","Recovery","Easy walk. Optional light tendon work if fully recovered",W],
+[30,"Wed","Review","Review your log. No max tests",[]]];
+var S={};try{S=JSON.parse(localStorage.getItem("p2")||"{}")}catch(e){}
+function save(){try{localStorage.setItem("p2",JSON.stringify(S))}catch(e){}}
+var now=new Date(),sel=0;
+if(now.getFullYear()==2026&&now.getMonth()==11&&now.getDate()>=18&&now.getDate()<=30)sel=now.getDate()-18;
+function st(i){return S[i]||(S[i]={c:{},l:""})}
+function doneDay(i){var e=D[i][4];if(!e.length)return !!st(i).c.day;return e.every(function(x,k){return st(i).c[k]})}
+function strip(){var h="";D.forEach(function(d,i){h+='<button class="d'+(d[4].length||d[2]=="Review"?"":" rest")+(i==sel?" sel":"")+(doneDay(i)?" done":"")+'" data-i="'+i+'"><b>'+d[0]+'</b><span>'+d[1]+'</span></button>'});var s=document.getElementById("strip");s.innerHTML=h;s.querySelectorAll(".d").forEach(function(b){b.onclick=function(){sel=+b.dataset.i;render()}})}
+function render(){strip();var d=D[sel],s=st(sel),c=document.getElementById("card"),h='<h2>'+d[2]+' · Dec '+d[0]+'</h2><p class="tag">'+d[3]+'</p><ul>';
+d[4].forEach(function(x,k){h+='<li class="'+(s.c[k]?"ok":"")+'"><label><input type="checkbox" data-k="'+k+'"'+(s.c[k]?" checked":"")+'><span><span class="n">'+x[0]+'</span><br><span class="r">'+x[1]+'</span></span></label></li>'});
+if(!d[4].length)h+='<li><label><input type="checkbox" data-k="day"'+(s.c.day?" checked":"")+'><span class="n">Done for the day</span></label></li>';
+h+='</ul>';
+if(d[2].indexOf("Strength")==0)h+='<div class="log"><label for="ld" style="padding:0">Backpack load</label><input id="ld" placeholder="e.g. 5 kg, felt easy" value="'+(s.l||"").replace(/"/g,"&quot;")+'"></div>';
+var tot=d[4].length||1,n=d[4].length?d[4].filter(function(x,k){return s.c[k]}).length:(s.c.day?1:0);
+h+='<p class="prog">'+n+' of '+tot+' done<span class="bar"><i style="width:'+(n/tot*100)+'%"></i></span></p>';
+c.innerHTML=h;
+c.querySelectorAll("input[type=checkbox]").forEach(function(b){b.onchange=function(){var k=b.dataset.k;s.c[k]=b.checked;save();render()}});
+var ld=document.getElementById("ld");if(ld)ld.oninput=function(){s.l=ld.value;save()}}
+render();
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(function(){});
+</script></body></html>
